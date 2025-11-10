@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lisytado_de_producto.PrimaryController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Listado de Productos" style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+    
+    <TableView fx:id="tablaProductos" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="nombreColumn" text="Nombre" prefWidth="150"/>
+            <TableColumn fx:id="precioColumn" text="Precio" prefWidth="100"/>
+            <TableColumn fx:id="categoriaColumn" text="Categoría" prefWidth="100"/>
+            <TableColumn fx:id="disponibilidadColumn" text="Disponibilidad" prefWidth="100"/>
+            <TableColumn fx:id="envioGratuitoColumn" text="Envío Gratuito" prefWidth="100"/>
+            <TableColumn fx:id="garantiaColumn" text="Garantía Extendida" prefWidth="120"/>
+            <TableColumn fx:id="ofertaColumn" text="En Oferta" prefWidth="100"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Crear Producto" onAction="#onCrearProducto"/>
+        <Button text="Ver Detalles" onAction="#onVerDetalles"/>
+        <Button text="Eliminar" onAction="#onEliminarProducto"/>
+    </HBox>
+</VBox>

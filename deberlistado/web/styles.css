@@ -1,0 +1,47 @@
+/* Estilos personalizados */
+.table th {
+    background-color: #f8f9fa;
+}
+
+.modal-dialog {
+    max-width: 500px;
+}
+
+.form-check-inline {
+    margin-right: 1rem;
+}
+
+/* Animación para el botón crear */
+.btn-primary:hover {
+    transform: translateY(-2px);
+    transition: transform 0.2s;
+}
+
+/* Estilos para los checkboxes */
+.form-check {
+    margin-bottom: 0.5rem;
+}
+
+/* Estilos para la tabla */
+.table-responsive {
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Estilos para las acciones en la tabla */
+.btn-action {
+    padding: 0.25rem 0.5rem;
+    margin: 0 0.25rem;
+}
+
+/* Estilo para el encabezado */
+h1 {
+    color: #2c3e50;
+    margin-bottom: 2rem;
+}
+
+/* Animación para las filas de la tabla */
+.table tbody tr:hover {
+    background-color: #f5f6f7;
+    transition: background-color 0.2s;
+}

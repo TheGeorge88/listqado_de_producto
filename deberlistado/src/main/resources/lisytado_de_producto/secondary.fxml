@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lisytado_de_producto.SecondaryController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Crear Nuevo Producto" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+    
+    <GridPane hgap="10" vgap="10">
+        <Label text="Nombre del producto:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="nombreField" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Precio del producto:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="precioField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Categoría:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="categoriaCombo" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Disponibilidad:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <HBox spacing="10" GridPane.rowIndex="3" GridPane.columnIndex="1">
+            <RadioButton fx:id="dispRB" text="Disponible"/>
+            <RadioButton fx:id="noDispRB" text="No disponible"/>
+        </HBox>
+
+        <Label text="Características adicionales:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+        <VBox spacing="5" GridPane.rowIndex="4" GridPane.columnIndex="1">
+            <CheckBox fx:id="envioCheck" text="Incluye envío gratuito"/>
+            <CheckBox fx:id="garantiaCheck" text="Garantía extendida"/>
+            <CheckBox fx:id="ofertaCheck" text="Producto en oferta"/>
+        </VBox>
+
+        <Label text="Descripción:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+        <TextArea fx:id="descripcionArea" prefRowCount="3" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Guardar Producto" onAction="#onGuardarProducto"/>
+        <Button text="Cancelar" onAction="#onCancelar"/>
+    </HBox>
+</VBox>
